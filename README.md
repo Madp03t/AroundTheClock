@@ -1,3 +1,4 @@
+
 # AroundTheClock
 
 A customizable, lightweight world clock dashboard inspired by friends around the world.
@@ -7,6 +8,8 @@ A customizable, lightweight world clock dashboard inspired by friends around the
 **Version 1.0 Beta 7** | Windows 11 (64-bit)
 
 Free to use. No installation required.
+
+<img width="2048" height="1285" alt="AroundTheClock_Demo" src="https://github.com/user-attachments/assets/4751bc47-ca7f-403b-93c8-44ca093fb480" />
 
 ## Features
 
